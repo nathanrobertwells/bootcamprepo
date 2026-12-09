@@ -30,6 +30,12 @@ footer {
     height: 80px;
 }
 
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .site-header img {
     height: 50px;
 }
@@ -108,7 +114,7 @@ h1 {
 footer { 
     height: 50px;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     margin: auto;
 }
@@ -116,6 +122,6 @@ footer {
 .footer-text {
     font-family: "Inter", sans-serif;
     font-weight: 400;
-    font-size: 12px;
+    font-size: 11px;
     color: var(--grey);
 }

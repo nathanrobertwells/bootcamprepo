@@ -45,7 +45,7 @@ footer {
     text-transform: uppercase;
     letter-spacing: 0.12em;
     font-size: 0.75rem;
-    font-weight: 700;
+    font-weight: 400;
 }
 
 h1 {
@@ -109,6 +109,10 @@ h1 {
 
 .btn:focus-visible {
     outline: 4px solid var(--green); outline-offset: 4px;
+}
+
+.button-gap {
+    width: 20px;
 }
 
 footer { 

@@ -1,4 +1,4 @@
-import Question from './FirstQuestion.jsx'
+import Question from './Question.jsx'
 
 function Modal() {
     return (

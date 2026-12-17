@@ -1,5 +1,5 @@
 import SiteHeader from './components/SiteHeader.jsx'
-import Question from './components/Question.jsx'
+import Modal from './components/Modal.jsx'
 import Footer from './components/Footer.jsx'
 
 function App() {
@@ -7,7 +7,7 @@ function App() {
     <>
     <SiteHeader />
     <main>
-        <Question />
+        <Modal />
     </main>
     <Footer />
     </>

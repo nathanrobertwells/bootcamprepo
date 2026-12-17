@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "text": "What type of film interests you?"
+    },
+    {
+        "id": 2,
+        "text": "Which of these formats do you prefer?"
+    },
+    {
+        "id": 3,
+        "text": "Pick one of the following genres."
+    }
+]

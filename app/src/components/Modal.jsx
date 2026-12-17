@@ -1,10 +1,10 @@
-import FirstQuestion from './FirstQuestion.jsx'
+import Question from './FirstQuestion.jsx'
 
 function Modal() {
     return (
 
         <div className="modal">
-        <FirstQuestion />
+        <Question />
         <div className="button-container">
                 <button className="btn close">Close</button>
         </div>

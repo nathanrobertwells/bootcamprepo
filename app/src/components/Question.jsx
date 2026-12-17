@@ -1,6 +1,7 @@
 import films from '../data/films.json'
+import questions from '../data/questions.json'
 
-function FirstQuestion() {
+function Question() {
 
     //Select all 'form' values and remove duplicates
     const form = [...new Set(films.map(film => film.form))];
@@ -16,8 +17,8 @@ function FirstQuestion() {
     return (
 
         <div className="question-container">
-            <span className="eyebrow">Question 1 of 3</span>
-            <h1 className="question">What type of film interests you?</h1>
+            <span className="eyebrow">Question {id} of 3</span>
+            <h1 className="question">{text}</h1>
             <div className="answers">
                 <button className="btn" onClick={() => handleFormSelection(form1)}>
                     {form1}
@@ -32,4 +33,4 @@ function FirstQuestion() {
     );
 }
 
-export default FirstQuestion;
+export default Question;
